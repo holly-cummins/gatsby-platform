@@ -127,7 +127,7 @@
     "json-loader": "^0.5.7",
     "linkinator": "^6.0.4",
     "markdown-yaml-metadata-parser": "^3.0.0",
-    "node-libcurl": "^4.0.0",
+    "node-libcurl": "^5.0.0",
     "object.assign": "^4.1.5",
     "postcss": "^8.4.33",
     "postcss-cli": "^5.0.1",
@@ -158,7 +158,7 @@
     "webpack-bundle-analyzer": "^4.10.2"
   },
   "engines": {
-    "node": ">=14.0 <=18",
+    "node": ">=18.0",
     "npm": ">=6.0.0"
   },
   "description": "This blog is a [GatsbyJS](https://www.gatsbyjs.com/) blog, based on the [HeroBlog starter](https://github.com/greglobinski/gatsby-starter-hero-blog?tab=readme-ov-file). This code is still a starter, intended to be populated with content. You can see the skeleton code running at [gatsby-platform.hollycummins.com](http://gatsby-platform.hollycummins.com).",
